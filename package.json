@@ -25,7 +25,7 @@
     "semantic-release": "26.0.1",
     "typescript": "6.0.3",
     "vite": "8.4.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "license": "GPL-3.0",
   "name": "sortjson.com",
