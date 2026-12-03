@@ -1,3 +1,26 @@
+## [2.2.13](https://github.com/ffflorian/sortjson.com/compare/v2.2.12...v2.2.13) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1882](https://github.com/ffflorian/sortjson.com/issues/1882)) ([ce1385b](https://github.com/ffflorian/sortjson.com/commit/ce1385b301660bb9a9f58b238a5c2ffd349b9539))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @ffflorian/oxfmt-config from 1.5.0 to 1.5.1 ([#1871](https://github.com/ffflorian/sortjson.com/issues/1871)) ([e6b3791](https://github.com/ffflorian/sortjson.com/commit/e6b37910e86916cacb073e4dbd30f79d1d47997d))
+* **deps-dev:** bump @ffflorian/semantic-release-config ([#1874](https://github.com/ffflorian/sortjson.com/issues/1874)) [ci skip] ([7611463](https://github.com/ffflorian/sortjson.com/commit/7611463ecae1259a997a4a443edb5ea1f7d72dde))
+* **deps-dev:** bump @testing-library/jest-dom from 7.0.1 to 8.0.0 ([#1873](https://github.com/ffflorian/sortjson.com/issues/1873)) [ci skip] ([7d9ad59](https://github.com/ffflorian/sortjson.com/commit/7d9ad592661f498b2e85035c3513211434a6f650))
+* **deps-dev:** bump @testing-library/user-event ([#1869](https://github.com/ffflorian/sortjson.com/issues/1869)) [ci skip] ([d3602e4](https://github.com/ffflorian/sortjson.com/commit/d3602e4ff1c8041ca9f5baae2d418ed094fb6502))
+* **deps-dev:** bump @types/react from 19.3.0 to 19.3.3 ([#1881](https://github.com/ffflorian/sortjson.com/issues/1881)) [ci skip] ([882b152](https://github.com/ffflorian/sortjson.com/commit/882b1522515876c8d97e8f586980e5b2327e18e6))
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#1878](https://github.com/ffflorian/sortjson.com/issues/1878)) [ci skip] ([ccb41cf](https://github.com/ffflorian/sortjson.com/commit/ccb41cfabfabe4fd2d7858a602c46a9507293e84))
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#1870](https://github.com/ffflorian/sortjson.com/issues/1870)) [ci skip] ([86c36eb](https://github.com/ffflorian/sortjson.com/commit/86c36eb7f6a829c457119f0639b119d9e6754746))
+* **deps-dev:** bump the oxc group across 1 directory with 2 updates ([#1877](https://github.com/ffflorian/sortjson.com/issues/1877)) [ci skip] ([618cd4a](https://github.com/ffflorian/sortjson.com/commit/618cd4af1e4e2fe570bde99bfa356ad271ed71b1))
+* **deps-dev:** bump the oxc group with 2 updates ([#1868](https://github.com/ffflorian/sortjson.com/issues/1868)) [ci skip] ([dfc63b9](https://github.com/ffflorian/sortjson.com/commit/dfc63b9c7efcf3958589e5638c3b9a91ae44bbac))
+* **deps-dev:** bump vite from 8.3.8 to 8.4.0 ([#1880](https://github.com/ffflorian/sortjson.com/issues/1880)) [ci skip] ([778adb5](https://github.com/ffflorian/sortjson.com/commit/778adb50f479c8093090f797aee834e5fdeca33f))
+* **deps-dev:** bump vitest from 5.1.0 to 5.1.1 ([#1872](https://github.com/ffflorian/sortjson.com/issues/1872)) [ci skip] ([295f419](https://github.com/ffflorian/sortjson.com/commit/295f419c7e47dbf70ab3393060fd40bda9032619))
+* **deps-dev:** bump vitest from 5.1.1 to 5.1.2 ([#1879](https://github.com/ffflorian/sortjson.com/issues/1879)) [ci skip] ([9de6b7c](https://github.com/ffflorian/sortjson.com/commit/9de6b7c41281908f5e05ec58f3d5406d55a3e1bc))
+* **deps:** bump yarn to version 4.19.0 ([#1875](https://github.com/ffflorian/sortjson.com/issues/1875)) ([862ddf7](https://github.com/ffflorian/sortjson.com/commit/862ddf764ff7d4594708fcb7b734d82bf5c58d11))
+* Group [@ffflorian](https://github.com/ffflorian) dependency updates ([#1876](https://github.com/ffflorian/sortjson.com/issues/1876)) [ci skip] ([e01db7e](https://github.com/ffflorian/sortjson.com/commit/e01db7e2fa62edc0991d277dce020ae94782e5b4))
+
 ## [2.2.12](https://github.com/ffflorian/sortjson.com/compare/v2.2.11...v2.2.12) (2026-11-24)
 
 ### Bug Fixes
