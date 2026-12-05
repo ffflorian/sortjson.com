@@ -1,3 +1,9 @@
+## [2.2.14](https://github.com/ffflorian/sortjson.com/compare/v2.2.13...v2.2.14) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** bump node from 26.13.1-alpine to 26.14.0-alpine ([#1883](https://github.com/ffflorian/sortjson.com/issues/1883)) ([ef9c2db](https://github.com/ffflorian/sortjson.com/commit/ef9c2dba762e2d3d5fbb40e8d4973a8fad6bc971))
+
 ## [2.2.13](https://github.com/ffflorian/sortjson.com/compare/v2.2.12...v2.2.13) (2026-12-03)
 
 ### Bug Fixes
