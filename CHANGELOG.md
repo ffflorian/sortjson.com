@@ -1,3 +1,9 @@
+## [2.2.15](https://github.com/ffflorian/sortjson.com/compare/v2.2.14...v2.2.15) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** bump node from `0b8e30c` to `454d0b0` ([#1884](https://github.com/ffflorian/sortjson.com/issues/1884)) ([0ad7763](https://github.com/ffflorian/sortjson.com/commit/0ad7763393e203e360c149f7afd199ce615216c9))
+
 ## [2.2.14](https://github.com/ffflorian/sortjson.com/compare/v2.2.13...v2.2.14) (2026-12-05)
 
 ### Bug Fixes
