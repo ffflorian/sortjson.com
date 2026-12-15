@@ -1,3 +1,9 @@
+## [2.2.17](https://github.com/ffflorian/sortjson.com/compare/v2.2.16...v2.2.17) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** Bump nginx to 1.31.11 ([b701213](https://github.com/ffflorian/sortjson.com/commit/b70121347b59750866b8925bcd68cc0ac42d0ac2))
+
 ## [2.2.16](https://github.com/ffflorian/sortjson.com/compare/v2.2.15...v2.2.16) (2026-12-15)
 
 ### Bug Fixes
