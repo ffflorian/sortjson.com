@@ -1,3 +1,21 @@
+## [2.2.16](https://github.com/ffflorian/sortjson.com/compare/v2.2.15...v2.2.16) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** bump node from 26.14.0-alpine to 26.15.0-alpine ([#1891](https://github.com/ffflorian/sortjson.com/issues/1891)) ([4f2155f](https://github.com/ffflorian/sortjson.com/commit/4f2155f70dfff8ef3cc1e9f63ded6975209c844c))
+
+### Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#1885](https://github.com/ffflorian/sortjson.com/issues/1885)) ([baa6ab7](https://github.com/ffflorian/sortjson.com/commit/baa6ab72c35867d9daa71a77c644fd2e12e6a438))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @testing-library/user-event ([#1888](https://github.com/ffflorian/sortjson.com/issues/1888)) ([9643c82](https://github.com/ffflorian/sortjson.com/commit/9643c820a4ca9a5c0463664037fe84afb81454f3))
+* **deps-dev:** bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#1887](https://github.com/ffflorian/sortjson.com/issues/1887)) ([6dcad3f](https://github.com/ffflorian/sortjson.com/commit/6dcad3fc3324ac05ae2429c7573c48aaaaedc30c))
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.1 ([#1890](https://github.com/ffflorian/sortjson.com/issues/1890)) ([5198a73](https://github.com/ffflorian/sortjson.com/commit/5198a73a1ebb882413c72d17721bf0f01af452a1))
+* **deps-dev:** bump the oxc group across 1 directory with 2 updates ([#1886](https://github.com/ffflorian/sortjson.com/issues/1886)) ([cb6fef2](https://github.com/ffflorian/sortjson.com/commit/cb6fef22749564a91959631340f83dad126247fa))
+* **deps-dev:** bump vite from 8.4.0 to 8.4.1 ([#1889](https://github.com/ffflorian/sortjson.com/issues/1889)) ([dfed6f2](https://github.com/ffflorian/sortjson.com/commit/dfed6f2e21eebe97d81972f0d0842b8639500a0e))
+
 ## [2.2.15](https://github.com/ffflorian/sortjson.com/compare/v2.2.14...v2.2.15) (2026-12-08)
 
 ### Bug Fixes
