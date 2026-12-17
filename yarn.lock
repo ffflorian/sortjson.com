@@ -1008,9 +1008,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/core@npm:^1.0.0-beta.13":
-  version: 1.0.0-beta.16
-  resolution: "@semantic-release/core@npm:1.0.0-beta.16"
+"@semantic-release/core@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@semantic-release/core@npm:1.0.0"
   dependencies:
     "@semantic-release/commit-analyzer": "npm:^14.0.0-beta.4"
     "@semantic-release/error": "npm:^4.0.0"
@@ -1023,7 +1023,7 @@ __metadata:
     get-stream: "npm:^6.0.0"
     git-log-parser: "npm:^1.2.0"
     hook-std: "npm:^4.0.0"
-    hosted-git-info: "npm:^9.0.0"
+    hosted-git-info: "npm:^10.0.0"
     import-from-esm: "npm:^2.0.0"
     lodash-es: "npm:^4.17.21"
     micromatch: "npm:^4.0.2"
@@ -1033,7 +1033,7 @@ __metadata:
     resolve-from: "npm:^5.0.0"
     semver: "npm:^7.3.2"
     signale: "npm:^1.2.1"
-  checksum: 10c0/7e1b95109b5e0bb9b1831b3fd4f11045eeca536ddc8b646a4df83ec5f50fa367ebe50fe95d04dc6c3095853a9cb4e00e026f7b61ce4b666299f8e5c749083b7d
+  checksum: 10c0/ccf1da1fa9bef5b09cde5ea071382668cf216834cff4b18bc21bfd3c3cb8ceeec5be047feb87312a19386f3fb4cf3e73514eb70e394fa5031439f14420facf24
   languageName: node
   linkType: hard
 
@@ -2484,7 +2484,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hosted-git-info@npm:^10.1.0, hosted-git-info@npm:^10.1.1":
+"hosted-git-info@npm:^10.0.0, hosted-git-info@npm:^10.1.0, hosted-git-info@npm:^10.1.1":
   version: 10.1.1
   resolution: "hosted-git-info@npm:10.1.1"
   dependencies:
@@ -4864,12 +4864,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semantic-release@npm:26.0.1":
-  version: 26.0.1
-  resolution: "semantic-release@npm:26.0.1"
+"semantic-release@npm:26.0.2":
+  version: 26.0.2
+  resolution: "semantic-release@npm:26.0.2"
   dependencies:
     "@semantic-release/commit-analyzer": "npm:^14.0.0-beta.4"
-    "@semantic-release/core": "npm:^1.0.0-beta.13"
+    "@semantic-release/core": "npm:^1.0.0"
     "@semantic-release/github": "npm:^12.0.0"
     "@semantic-release/npm": "npm:^14.0.0-beta.2"
     "@semantic-release/release-notes-generator": "npm:^15.0.0-beta.3"
@@ -4883,7 +4883,7 @@ __metadata:
     yargs: "npm:^18.0.0"
   bin:
     semantic-release: bin/semantic-release.js
-  checksum: 10c0/e67275c662adc0009921332e7d58adc85525990c54caf518937ea559cad8684bc500fc907cfbf24e1aad679706e6eea494c3029f1b000c925f9ca71c39cd5edc
+  checksum: 10c0/46be58e47d8425e247f9a82966d78fe88f8398b15bd077ac086ea438446476deb69b51924383cc158401994b0a5c72bd1f534a803a5ee70e57f3841079120d0d
   languageName: node
   linkType: hard
 
@@ -5039,7 +5039,7 @@ __metadata:
     oxlint: "npm:1.96.0"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
-    semantic-release: "npm:26.0.1"
+    semantic-release: "npm:26.0.2"
     typescript: "npm:6.0.3"
     vite: "npm:8.4.2"
     vitest: "npm:5.1.2"
