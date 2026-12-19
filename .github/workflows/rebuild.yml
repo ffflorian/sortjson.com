@@ -1,0 +1,36 @@
+name: Rebuild image
+
+permissions: {}
+
+on:
+  schedule:
+    - cron: '0 5 * * 4'
+      timezone: 'Europe/Berlin'
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    name: Rebuild image for latest release
+    permissions:
+      contents: read
+      packages: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ffflorian/actions/docker-image-rebuild@v1.31.1
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  deploy:
+    name: Deploy latest image
+    needs: rebuild
+    permissions:
+      deployments: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        uses: ffflorian/actions/coolify-deploy@v1.31.1
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          domain: ${{ secrets.COOLIFY_DOMAIN }}
+          token: ${{ secrets.COOLIFY_TOKEN }}
+          uuid: ${{ secrets.COOLIFY_UUID }}
