@@ -1,3 +1,22 @@
+## [2.2.18](https://github.com/ffflorian/sortjson.com/compare/v2.2.17...v2.2.18) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** bump node from 26.15.0-alpine to 26.15.1-alpine ([#1899](https://github.com/ffflorian/sortjson.com/issues/1899)) ([e456315](https://github.com/ffflorian/sortjson.com/commit/e4563155d998b0b0f3b1c132e1acb09f96da2a4e))
+
+### Continuous Integration
+
+* add weekly image rebuild ([#1898](https://github.com/ffflorian/sortjson.com/issues/1898)) ([77a9f41](https://github.com/ffflorian/sortjson.com/commit/77a9f410704cbe1462c4de7205f9ace9d049cb56))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @testing-library/user-event ([#1894](https://github.com/ffflorian/sortjson.com/issues/1894)) ([319bcd5](https://github.com/ffflorian/sortjson.com/commit/319bcd5726c144e2c2e6fcd750ea57c33bf1cc1e))
+* **deps-dev:** bump jsdom from 31.0.1 to 31.2.0 ([#1895](https://github.com/ffflorian/sortjson.com/issues/1895)) ([ecfd673](https://github.com/ffflorian/sortjson.com/commit/ecfd673f8ffaa09c73577f10cb5fad16dcda7265))
+* **deps-dev:** bump lefthook from 2.3.1 to 2.3.2 ([#1897](https://github.com/ffflorian/sortjson.com/issues/1897)) ([a9cc2f5](https://github.com/ffflorian/sortjson.com/commit/a9cc2f531c288038495bb87ccf926c7606e6a59b))
+* **deps-dev:** bump semantic-release from 26.0.1 to 26.0.2 ([#1893](https://github.com/ffflorian/sortjson.com/issues/1893)) ([502d108](https://github.com/ffflorian/sortjson.com/commit/502d108ea717fdfa433021a5a049ee14eebd3639))
+* **deps-dev:** bump the oxc group across 1 directory with 2 updates ([#1892](https://github.com/ffflorian/sortjson.com/issues/1892)) ([4ebd711](https://github.com/ffflorian/sortjson.com/commit/4ebd711e7c3ebbdf1bd7e36c8ababaf1406e3635))
+* **deps-dev:** bump vite from 8.4.1 to 8.4.2 ([#1896](https://github.com/ffflorian/sortjson.com/issues/1896)) ([8796747](https://github.com/ffflorian/sortjson.com/commit/8796747f05844403e0503a2509e6aa0af6803c2f))
+
 ## [2.2.17](https://github.com/ffflorian/sortjson.com/compare/v2.2.16...v2.2.17) (2026-12-15)
 
 ### Bug Fixes
