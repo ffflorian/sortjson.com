@@ -1,3 +1,9 @@
+## [2.2.19](https://github.com/ffflorian/sortjson.com/compare/v2.2.18...v2.2.19) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([#1900](https://github.com/ffflorian/sortjson.com/issues/1900)) ([89f013c](https://github.com/ffflorian/sortjson.com/commit/89f013c65fc8e22dc6d3071f65d6cc5f1c0a7c84))
+
 ## [2.2.18](https://github.com/ffflorian/sortjson.com/compare/v2.2.17...v2.2.18) (2026-12-21)
 
 ### Bug Fixes
