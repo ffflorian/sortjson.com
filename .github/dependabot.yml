@@ -33,6 +33,10 @@ updates:
       react:
         patterns:
           - react*
+      semantic-release:
+        patterns:
+          - '@semantic-release/*'
+          - semantic-release
     open-pull-requests-limit: 99
     package-ecosystem: npm
     schedule:
