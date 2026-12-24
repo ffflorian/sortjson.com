@@ -19,7 +19,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
     "jsdom": "31.2.0",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "semantic-release": "26.0.2",
